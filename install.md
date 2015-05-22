@@ -2,7 +2,7 @@ I followed along the instructions provided on the [simpleSAMLphp](https://simple
 
 Download the latest version of the code from the simpleSAMLphp download page [https://simplesamlphp.org/download](https://simplesamlphp.org/download)
 
-Unpack the tarball in the /var directory (you may need to sudo these commands depending on which user you are using at the terminal prompt):
+Unpack the tarball in the /var directory _(you may need to sudo these commands depending on which user you are using at the terminal prompt)_:
 
     cd /var
 
