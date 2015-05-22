@@ -38,5 +38,12 @@ Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my l
         </Directory>
     </VirtualHost>
 
+Create the document root directory /var/www/simplesaml
 
+    mkdir /var/www/simplesaml
 
+Then create a simple index file to make sure you web server is working properly
+
+    echo "<?php echo 'SimpleSAML example'; ?>" > /var/www/simplesaml/index.php
+
+Restart your web server, and you should see your basic simpleSAML page.  Before proceeding any further, you should take the time to review your simpleSAMLphp config.php file as described on the [simpleSAMLphp.org](https://simplesamlphp.org/docs/stable/simplesamlphp-install#section_7) website.  There are some default settings that should be changed right away.
