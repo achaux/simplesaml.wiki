@@ -1,0 +1,15 @@
+I followed along the instructions provided on the [simpleSAMLphp](https://simplesamlphp.org/docs/stable/simplesamlphp-install) website.  Here is a synopsis:
+
+Download the latest version of the code from the simpleSAMLphp download page [https://simplesamlphp.org/download](https://simplesamlphp.org/download)
+
+Unpack the tarball in the /var directory:
+    cd /var
+    wget https://simplesamlphp.org/res/downloads/simplesamlphp-1.13.2.tar.gz
+    tar -xzf simplesamlphp-1.13.2.tar.gz
+
+Rename the directory simplesamlphp-1.13.2 to simplesamlphp
+    mv simplesamlphp-1.13.2 simplesamlphp
+
+The /var/simplesamlphp/www directory must be accessible by the web server.  If you run the Apache web server with the apache user, change the owner and group to apache:
+    chown -R apache:apache /var/simplesamlphp/www
+
