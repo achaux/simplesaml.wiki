@@ -18,3 +18,25 @@ The /var/simplesamlphp/www directory must be accessible by the web server.  If y
 
     chown -R apache:apache /var/simplesamlphp/www
 
+##Apache Configuration##
+
+Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my local machine, and I use Zend Server Ce, so I will simply create a new VirtualHost configuration file in /usr/local/zend/apache2/conf.d/simplesamlphp.conf.  You can add the configuration file to wherever your conf.d directory exists:
+
+    #### SimpleSAML sandbox ####
+    <VirtualHost localhost:8887>
+        ServerName localhost
+        DocumentRoot /var/www/simplesaml
+        Alias /simplesaml /var/simplesamlphp/www
+        LogFormat combined
+        ErrorLog /var/www/log/simplesaml_error.log
+        TransferLog /var/www/log/simplesaml_access.log
+        <Directory "/var/www/simplesaml">
+            Options All
+            AllowOverride All
+            Order allow,deny
+            Allow from all
+        </Directory>
+    </VirtualHost>
+
+
+
