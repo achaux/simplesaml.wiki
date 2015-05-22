@@ -2,4 +2,4 @@
 This is a brief tutorial on getting a SAML IDP and SP running on a local machine for testing and training purposes.  I installed and configured the software on a Mac running OS X 10.10 (Yosemite), but you should be able to follow along on any *nix operating system.
 
 Contents:
-* [[Installation and Apache configuration on localhost|install]]
+* [[Installation and Apache configuration on localhost|Installation-&-Configuration]]
