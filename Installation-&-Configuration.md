@@ -26,7 +26,6 @@ Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my l
     <VirtualHost localhost:8887>
         ServerName localhost
         DocumentRoot /var/www/simplesaml
-        Alias /simplesaml /var/simplesamlphp/www
         LogFormat combined
         ErrorLog /var/www/log/simplesaml_error.log
         TransferLog /var/www/log/simplesaml_access.log
@@ -41,6 +40,10 @@ Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my l
 Create the document root directory /var/www/simplesaml
 
     mkdir /var/www/simplesaml
+
+Create the symbolic link to the /var/simplesamlphp/www directory
+
+    ln -s /var/simplesamlphp/www /var/www/simplesaml/simplesaml
 
 Then create a simple index file to make sure you web server is working properly
 
