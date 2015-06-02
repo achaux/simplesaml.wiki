@@ -64,6 +64,6 @@ Restart your web server, and you should see your basic simpleSAML page.  Before 
 
 Now that the Apache server is working, I am going to set up both a service provider (SP), which will display protected content if the user has successfully authenticated, and an identity provider (IdP), which will authenticate the user and redirect her back to the protected site. 
 
-[[Service provider setup|sp-setup]]
+[[Service provider setup|Service-Provider-Setup]]
 
-[[Identity provider setup|idp-setup]]
+[[Identity provider setup|Identity-Provider-Setup]]
