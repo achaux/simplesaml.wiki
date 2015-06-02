@@ -3,3 +3,5 @@ This is a brief tutorial on getting a SAML IDP and SP running on a local machine
 
 Contents:
 * [[Installation and Apache configuration on localhost|Installation-&-Configuration]]
+    * [[Service Provider Setup|Service-Provider-Setup]]
+    * [[Identity Provider Setup|Identity-Provider-Setup]]
