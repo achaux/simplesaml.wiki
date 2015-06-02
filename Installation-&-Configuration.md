@@ -60,9 +60,10 @@ Then create a simple index file to make sure you web server is working properly
 
 Restart your web server, and you should see your basic simpleSAML page.  Before proceeding any further, you should take the time to review your simpleSAMLphp config.php file as described on the [simpleSAMLphp.org](https://simplesamlphp.org/docs/stable/simplesamlphp-install#section_7) website.  There are some default settings that should be changed right away.
 
-## Configuration ##
+#### simpleSAMLphp Configuration ####
 
-Now that the Apache server is working, configure simpleSAMLphp via the administrative interface, which is available by accessing the /simplesaml path on your local instance:
+Now that the Apache server is working, I am going to set up both a service provider (SP), which will display protected content if the user has successfully authenticated, and an identity provider (IdP), which will authenticate the user and redirect her back to the protected site. 
 
-    http://localhost:8887/simplesaml
+[[Service provider setup|sp-setup]]
 
+[[Identity provider setup|idp-setup]]
