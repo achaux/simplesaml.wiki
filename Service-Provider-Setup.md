@@ -48,4 +48,21 @@ Now we need to update the /var/simplesamlphp/config/authsources.php file to refl
         // The entity ID of this SP.
         // Can be NULL/unset, in which case an entity ID is generated based on the metadata URL.
         'entityID' => null,
-        ...
+    ...
+
+The SP now needs to know about the IdPs that are going to connect to it.  Allowed IdPs are configured in the /var/simplesamlphp/metadata/saml20-idp-remote.php file.  The configuration files also have an associative, multidimensional array format:
+
+    <?php
+    /* The IdP's entity ID is used for the array index */
+    $metadata['http://localhost:8887'] = array(
+        /* Configuration options for the first IdP. */
+        'name' => array(
+            'en' => 'Test IdP residing at localhost:8887'
+        ),
+        'description' => 'The localhost IdP will be set up to log in users and set up new accounts.',
+        'icon'                 => '/images/icons/localhost.128.png',
+        'SingleSignOnService'  => 'http://localhost:8887/simplesaml/saml2/idp/SSOService.php',
+        'SingleLogoutService'  => 'http://localhost:8887/simplesaml/saml2/idp/SingleLogoutService.php',
+        'certFingerprint'      => 'c9ed4dfb07caf13fc21e0fec1572047eb8a7a4cb',
+    );
+...
