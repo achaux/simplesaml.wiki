@@ -54,15 +54,15 @@ The SP now needs to know about the IdPs that are going to connect to it.  Allowe
 
     <?php
     /* The IdP's entity ID is used for the array index */
-    $metadata['http://localhost:8887'] = array(
+    $metadata['http://sp.local'] = array(
         /* Configuration options for the first IdP. */
         'name' => array(
             'en' => 'Test IdP residing at localhost:8887'
         ),
         'description' => 'The localhost IdP will be set up to log in users and set up new accounts.',
         'icon'                 => '/images/icons/localhost.128.png',
-        'SingleSignOnService'  => 'http://localhost:8887/simplesaml/saml2/idp/SSOService.php',
-        'SingleLogoutService'  => 'http://localhost:8887/simplesaml/saml2/idp/SingleLogoutService.php',
+        'SingleSignOnService'  => 'http://sp.local/simplesaml/saml2/idp/SSOService.php',
+        'SingleLogoutService'  => 'http://sp.local/simplesaml/saml2/idp/SingleLogoutService.php',
         'certFingerprint'      => 'c9ed4dfb07caf13fc21e0fec1572047eb8a7a4cb',
     );
 ...
