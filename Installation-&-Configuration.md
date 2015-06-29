@@ -46,6 +46,14 @@ Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my l
         </Directory>
     </VirtualHost>
 
+Make sure to add sp.local to the /etc/hosts file (and idp.local if you are going to set up a local IdP):
+
+    ...
+    127.0.0.1	localhost
+    127.0.0.1	sp.local
+    127.0.0.1	idp.local
+    ...
+
 Create the document root directory /var/www/simplesaml
 
     mkdir /var/www/simplesaml
