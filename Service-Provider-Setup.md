@@ -61,8 +61,8 @@ The SP now needs to know about the IdPs that are going to connect to it.  Allowe
         ),
         'description' => 'The localhost IdP will be set up to log in users and set up new accounts.',
         'icon'                 => '/images/icons/localhost.128.png',
-        'SingleSignOnService'  => 'http://sp.local/simplesaml/saml2/idp/SSOService.php',
-        'SingleLogoutService'  => 'http://sp.local/simplesaml/saml2/idp/SingleLogoutService.php',
+        'SingleSignOnService'  => 'http://idp.local/simplesaml/saml2/idp/SSOService.php',
+        'SingleLogoutService'  => 'http://idp.local/simplesaml/saml2/idp/SingleLogoutService.php',
         'certFingerprint'      => 'c9ed4dfb07caf13fc21e0fec1572047eb8a7a4cb',
     );
 ...
