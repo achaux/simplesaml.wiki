@@ -3,6 +3,6 @@ This is a brief tutorial on getting a SAML IDP and SP running on a local machine
 
 Contents:
 * [[Installation and configuration on localhost|Installation-&-Configuration]]
-    * [[Create security certificates|Create-Self-Signed-Certificate]]
+    * [[Create security certificates for Apache|Create-Self-Signed-Certificate]]
     * [[Service Provider Setup|Service-Provider-Setup]]
     * [[Identity Provider Setup|Identity-Provider-Setup]]
