@@ -30,11 +30,11 @@
     echo "type '$HOST_NAME' when asked 'Common Name (e.g. server FQDN or YOUR name) []:'"
     echo "type your email address when asked 'Email Address []:'"
     echo
-    echo "Leave blank (hit enter) when ased for 'A challenge password []:'"
-    echo "Leave blank (hit enter) when ased for 'An optional company name []:'"
+    echo "Leave blank (hit enter) when asked for 'A challenge password []:'"
+    echo "Leave blank (hit enter) when asked for 'An optional company name []:'"
     echo
     
-    # 1) Generate a private key with a password
+    # 1) Generate a 2048 bit private key with a password
     openssl genrsa -des3 -out $HOST_NAME.orig.key 2048
     
     # 2) Remove the pass phrase of the RSA private key, 
