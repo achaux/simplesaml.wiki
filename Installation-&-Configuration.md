@@ -29,11 +29,11 @@ The /var/simplesamlphp/www directory must be accessible by the web server.  If y
 
 ## Apache Configuration ##
 
-Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my local machine, and I use Zend Server Ce, so I will simply create a new VirtualHost configuration file in /usr/local/zend/apache2/conf.d/simplesamlphp.conf.  You can add the configuration file to wherever your conf.d directory exists:
+Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my local machine, and I use Zend Server Ce, so I will simply create a new VirtualHost configuration file in /usr/local/zend/apache2/conf.d/simplesamlphp.80.conf.  You can add the configuration file to wherever your conf.d directory exists:
 
     #### SimpleSAML sandbox ####
-    <VirtualHost sp.local>
-        ServerName localhost
+    <VirtualHost *:80>
+	ServerName sp.local
         DocumentRoot /var/www/simplesaml
         LogFormat combined
         ErrorLog /var/www/log/simplesaml_error.log
@@ -44,8 +44,31 @@ Next, configure Apache to recognize simpleSAMLphp.  I run multiple sites on my l
             Order allow,deny
             Allow from all
         </Directory>
+        
+        # Optional: redirect all requests to https:
+        Redirect "/" "https://sp.local/"
+        
     </VirtualHost>
 
+Optionally, I also create a VirtualHost configuration file for https in /usr/local/zend/apache2/conf.d/simplesamlphp.443.conf.  In order to set up HTTPS on a localhost, you need to generate a self-signed certificate and point to the certificate in the VirtualHost configuration:
+
+    #### SimpleSAML sandbox ####
+    <VirtualHost *:443>
+	ServerName sp.local
+        DocumentRoot /var/www/simplesaml
+        LogFormat combined
+        ErrorLog /var/www/log/simplesaml_error.log
+        TransferLog /var/www/log/simplesaml_access.log
+        SSLEngine on
+        SSLCertificateFile /usr/local/zend/apache2/conf/ssl.crt/d6.local.crt
+        SSLCertificateKeyFile /usr/local/zend/apache2/conf/ssl.key/d6.local.key
+        <Directory "/var/www/simplesaml">
+            Options All
+            AllowOverride All
+            Order allow,deny
+            Allow from all
+        </Directory>
+    </VirtualHost>
 Make sure to add sp.local to the /etc/hosts file (and idp.local if you are going to set up a local IdP):
 
     ...
