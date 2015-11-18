@@ -54,7 +54,7 @@ The SP now needs to know about the IdPs that are going to connect to it.  Allowe
 
     <?php
     /* The IdP's entity ID is used for the array index */
-    $metadata['http://sp.local'] = array(
+    $metadata['http://idp.local'] = array(
         /* Configuration options for the first IdP. */
         'name' => array(
             'en' => 'Test IdP residing at sp.local'
