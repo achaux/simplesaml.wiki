@@ -57,7 +57,7 @@ The SP now needs to know about the IdPs that are going to connect to it.  Allowe
     $metadata['http://idp.local'] = array(
         /* Configuration options for the first IdP. */
         'name' => array(
-            'en' => 'Test IdP residing at sp.local'
+            'en' => 'Test IdP residing at idp.local'
         ),
         'description' => 'The localhost IdP will be set up to log in users and set up new accounts.',
         'icon'                 => '/images/icons/localhost.128.png',
